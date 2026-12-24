@@ -15,8 +15,8 @@ The official places to get HebPdf are hebpdf.co.il, Microsoft Store and this pag
 
 עורכים PDF בעברית ישירות בעמוד, בלי להמיר ל־Word. היכולות העיקריות בחינם.
 
-- <b>Windows:</b> <a href="https://apps.microsoft.com/detail/9NJP4DJWGPND?hl=he-IL&amp;cid=hebpdf-github">Microsoft Store</a>
-- <b>Mac:</b> <a href="https://github.com/HebPdf/HebPdf/releases/latest">קובץ ההתקנה ב־Releases</a> או <a href="https://hebpdf.co.il/install-mac/">באתר</a>. צריך Mac עם שבב Apple (M1 ומעלה) ו־macOS 15 Sequoia ומעלה.
+- <b>ל־Windows:</b> <a href="https://apps.microsoft.com/detail/9NJP4DJWGPND?hl=he-IL&amp;cid=hebpdf-github">Microsoft Store</a>
+- <b>ל־Mac:</b> <a href="https://github.com/HebPdf/HebPdf/releases/latest">קובץ ההתקנה ב־Releases</a> או <a href="https://hebpdf.co.il/install-mac/">באתר</a>. צריך Mac עם שבב Apple (M1 ומעלה) ו־macOS 15 Sequoia ומעלה.
 - <b>האתר והמדריך למשתמש:</b> <a href="https://hebpdf.co.il/">hebpdf.co.il</a>
 - <b>תמיכה:</b> <a href="https://hebpdf.co.il/support/">שאלות ותקלות</a>
 
